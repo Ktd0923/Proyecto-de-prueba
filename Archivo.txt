@@ -2,3 +2,5 @@ Hola, estoy en la clase
 
 Estoy agregando un segundo párrafo
 y yo te propongo este cambio, agrega un cuarto parrafo
+
+La World War II impulsó avances tecnológicos enormes en muy poco tiempo: durante el conflicto se desarrollaron los primeros computadores programables, el radar moderno, motores a reacción y la energía nuclear. Muchas tecnologías que hoy parecen cotidianas surgieron directa o indirectamente de investigaciones militares realizadas en esos años.
